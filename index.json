@@ -1,7 +1,7 @@
 {
   "pluginId": "lethal-lawnmower",
   "repoVersion": "1",
-  "generatedAt": "2026-12-13T00:01:52.8097632Z",
+  "generatedAt": "2026-12-13T00:12:08.0417725Z",
   "games": [
     {
       "gameId": "bejeweled-3",
@@ -29,7 +29,7 @@
       "gameId": "injustice-gods-among-us",
       "displayName": "Injustice: Gods Among Us Ultimate Edition",
       "modName": "Injustice Access",
-      "description": "Reads the menus of Injustice: Gods Among Us Ultimate Edition (Steam) through your screen reader, with spoken fight information and optional audio cues. Mostly a personal project, played on Linux with Proton Experimental and Orca. On Windows, speech was checked with NVDA, but nobody has tried the mod in the game there yet.",
+      "description": "Screen reader support for the Steam version of Injustice: Gods Among Us Ultimate Edition. Reads menus, settings, pop-up messages, character select and ladders, and announces combos, clashes, health, super meter and time in fights. Includes optional audio cues with individual volume controls. Beta: online play, the store and some Archives screens are not fully tested. Played on Linux with Proton Experimental and Orca; on Windows, speech is verified with NVDA, but the mod is untested in the game.",
       "steamAppId": "242700",
       "linuxSteamAppId": null,
       "exeName": "DiscContentPCG/Injustice.exe",
