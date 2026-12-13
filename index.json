@@ -1,7 +1,7 @@
 {
   "pluginId": "lethal-lawnmower",
   "repoVersion": "1",
-  "generatedAt": "2026-12-13T00:12:08.0417725Z",
+  "generatedAt": "2026-12-13T18:30:08.5927494Z",
   "games": [
     {
       "gameId": "bejeweled-3",
@@ -33,6 +33,28 @@
       "steamAppId": "242700",
       "linuxSteamAppId": null,
       "exeName": "DiscContentPCG/Injustice.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "injustice-2",
+      "displayName": "Injustice 2",
+      "modName": "Injustice 2 Access",
+      "description": "Screen reader support for the Steam version of Injustice 2. Reads menus, settings, pop-up messages, character select, the Multiverse, gear, Mother Boxes and leaderboards, and announces combos, clashes, health, super meter and time in fights. Includes optional audio cues with individual volume controls. Beta: tutorials, practice mode, move lists, story and the online lobby are not yet tested in the game. Played on Linux with Proton Experimental and Orca; on Windows, speech is verified with NVDA, but the mod is untested in the game.",
+      "steamAppId": "627270",
+      "linuxSteamAppId": null,
+      "exeName": "Binaries/Retail/Injustice2.exe",
       "linuxExeName": null,
       "probeRules": [],
       "linuxProbeRules": [],
@@ -81,6 +103,26 @@
         "sha256": "bcbfb5700c2866fdc81c555a89ff12b3f73c635f3fd1f009006146bd2409b38c",
         "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/v0.1.1",
         "notes": "Test release. Says the next opponent on a ladder and your place in the ladder list. On Windows, speech was checked with NVDA, but nobody has tried the mod in the game there yet.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "injustice-2": [
+      {
+        "gameId": "injustice-2",
+        "pluginId": "lethal-lawnmower",
+        "version": "0.1.0",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.0/injustice-2-0.1.0-linux.zip",
+          "sha256": "b309c21e0cdacc210d562b12d08083e4d58460e43582479cec14b22451211664"
+        },
+        "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.0/injustice-2-0.1.0-windows.zip",
+        "sha256": "07be59d32b98b65a66b0a84f88e5fe587f34767c497ccd2932d4fc959e80dda2",
+        "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.0",
+        "notes": "First test release. Tutorials, practice mode, the move list, story and the online lobby have not been tried in the game yet. The game closed by itself once during a fight; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. On Windows, speech was checked with NVDA, but nobody has tried the mod in the game there yet.",
         "compatibility": null,
         "patreon": null
       }
