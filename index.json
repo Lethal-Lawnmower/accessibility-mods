@@ -1,7 +1,7 @@
 {
   "pluginId": "lethal-lawnmower",
   "repoVersion": "1",
-  "generatedAt": "2026-12-14T18:46:03.3031866Z",
+  "generatedAt": "2026-12-14T19:41:19.1559307Z",
   "games": [
     {
       "gameId": "bejeweled-3",
@@ -323,6 +323,24 @@
         "sha256": "d0e85b2d668d105a43f6acd6f66cc45b4cb6037d1d17f66823e6d607beb7b42c",
         "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.7",
         "notes": "Says when the game starts if another Injustice 2 mod might be installed. These mods conflict: please remove the other one first. Help with that is on the release page. Combo lessons, story and the online lobby have not been tried. The game closed by itself once during a fight, with an earlier version; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Windows testing has only just begun.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "injustice-2",
+        "pluginId": "lethal-lawnmower",
+        "version": "0.1.8",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.8/injustice-2-0.1.8-linux.zip",
+          "sha256": "0718dd67051770e1b10da65ed83f163efc25024faac3b46f58e3bfe7dbf1fbb5"
+        },
+        "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.8/injustice-2-0.1.8-windows.zip",
+        "sha256": "7cc11c20841775989a780017edcd3456ded179e0458c1a99ee6837cdcb5705e0",
+        "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.8",
+        "notes": "Tutorial texts are no longer cut off. In tutorials the right stick goes through the text, and clicking it reads all of it. Says when the game starts if another Injustice 2 mod might be installed. These mods conflict: please remove the other one first. Help with that is on the release page. Combo lessons, story and the online lobby have not been tried. The game closed by itself once during a fight, with an earlier version; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Windows testing has only just begun.",
         "compatibility": null,
         "patreon": null
       }
