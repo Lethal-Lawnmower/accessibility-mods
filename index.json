@@ -1,7 +1,7 @@
 {
   "pluginId": "lethal-lawnmower",
   "repoVersion": "1",
-  "generatedAt": "2026-12-14T14:13:50.0482681Z",
+  "generatedAt": "2026-12-14T14:41:49.7996074Z",
   "games": [
     {
       "gameId": "bejeweled-3",
@@ -125,6 +125,20 @@
         "sha256": "02e3c09a49de55c143be71f1d0a4650fa0071b22da56684181e3b6c813b7c438",
         "changelogUrl": null,
         "notes": "Fixes a crash at startup on Windows: in 0.2.2 and 0.3 the game could close right after Controller found. Nothing else has changed. The fix was checked on Linux with Windows\u0027 behaviour imitated, not yet on Windows itself. If the game still closes, go back to 0.2.1.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "bejeweled-3",
+        "pluginId": "lethal-lawnmower",
+        "version": "0.3.2",
+        "channel": "stable",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/Lethal-Lawnmower/Bejeweled3-Access/releases/download/v0.3.2/bejeweled-3-0.3.2.zip",
+        "sha256": "fd84f0eaf1b0772a0a6833bb5553e9c40ceb4dbf6f29b2a0f9c0bb5d6d8e8019",
+        "changelogUrl": null,
+        "notes": "Flick the right stick to swap the gem under the cursor straight away, like W, A, S and D on the keyboard. One flick makes one swap. Includes the Windows startup crash fix from 0.3.1. For haptics, the PS5 controller must be enabled as a sound device in Windows, but not as the default one.",
         "compatibility": null,
         "patreon": null
       }
