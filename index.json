@@ -1,7 +1,7 @@
 {
   "pluginId": "lethal-lawnmower",
   "repoVersion": "1",
-  "generatedAt": "2026-12-14T00:58:30.9747184Z",
+  "generatedAt": "2026-12-14T01:22:24.0804015Z",
   "games": [
     {
       "gameId": "bejeweled-3",
@@ -97,6 +97,20 @@
         "sha256": "f48846dc2fd8abbf21d6b1ef3a49e076efb56096e30991189c17766489403a59",
         "changelogUrl": null,
         "notes": "Controller support, by TheBlindOni. Press Create (View on Xbox) for the button list. Controller support has not been tested on Windows: this version was built on Linux and has only been run there, with a PS5 DualSense on a USB cable. If it gives you trouble on Windows, go back to 0.2.1.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "bejeweled-3",
+        "pluginId": "lethal-lawnmower",
+        "version": "0.3",
+        "channel": "stable",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/Lethal-Lawnmower/Bejeweled3-Access/releases/download/v0.3/bejeweled-3-0.3.zip",
+        "sha256": "f6b7c5b559bd62c3549751c59952a1e0c587794ab14bb2838b6eac6425dfb745",
+        "changelogUrl": null,
+        "notes": "Feel the board on a PS5 DualSense connected by USB cable: matches explode, and gems land one by one. On from the start; haptics=off in settings.ini turns it off. Haptics and controller support have not been tested on Windows. If you feel nothing, see the readme. If anything goes wrong, go back to 0.2.1.",
         "compatibility": null,
         "patreon": null
       }
