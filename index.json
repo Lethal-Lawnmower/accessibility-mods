@@ -1,7 +1,7 @@
 {
   "pluginId": "lethal-lawnmower",
   "repoVersion": "1",
-  "generatedAt": "2026-12-14T16:07:13.7557264Z",
+  "generatedAt": "2026-12-14T18:46:03.3031866Z",
   "games": [
     {
       "gameId": "bejeweled-3",
@@ -305,6 +305,24 @@
         "sha256": "c8d30d6907973dc19201572cbfa1ab765471975865c9c11ff30c93ecc92f3e72",
         "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.6",
         "notes": "Supers say the hits and damage of the whole combo. Not heard in the game yet. Combo lessons, story and the online lobby have not been tried. The game closed by itself once during a fight, with an earlier version; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Windows testing has only just begun.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "injustice-2",
+        "pluginId": "lethal-lawnmower",
+        "version": "0.1.7",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.7/injustice-2-0.1.7-linux.zip",
+          "sha256": "e4f2661e83ea3c8c33cc7732107b1462faf0f4c5992a2a2447e4fe39a468cb05"
+        },
+        "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.7/injustice-2-0.1.7-windows.zip",
+        "sha256": "d0e85b2d668d105a43f6acd6f66cc45b4cb6037d1d17f66823e6d607beb7b42c",
+        "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.7",
+        "notes": "Says when the game starts if another Injustice 2 mod might be installed. These mods conflict: please remove the other one first. Help with that is on the release page. Combo lessons, story and the online lobby have not been tried. The game closed by itself once during a fight, with an earlier version; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Windows testing has only just begun.",
         "compatibility": null,
         "patreon": null
       }
