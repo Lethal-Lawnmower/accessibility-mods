@@ -1,7 +1,7 @@
 {
   "pluginId": "lethal-lawnmower",
   "repoVersion": "1",
-  "generatedAt": "2026-12-14T14:41:49.7996074Z",
+  "generatedAt": "2026-12-14T15:25:02.3446787Z",
   "games": [
     {
       "gameId": "bejeweled-3",
@@ -251,6 +251,24 @@
         "sha256": "4dfa9e715eb2934da641f8463ae6bbc8c80c01853542acd6dd5232d6521bc003",
         "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.3",
         "notes": "Items, descriptions and positions are spoken in one go, with the position last. Loadouts say what is equipped, and unused ability slots say \u0022empty\u0022. Fewer repeated Power on messages for opponents such as Red Hood. Not heard in the game yet. Combo lessons, practice mode, story and the online lobby have not been tried in the game. The game closed by itself once during a fight; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Windows testing has only just begun.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "injustice-2",
+        "pluginId": "lethal-lawnmower",
+        "version": "0.1.4",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.4/injustice-2-0.1.4-linux.zip",
+          "sha256": "f4202ed60d90256957dff64ce9d0f334f7dcab6fbfd9f6b71e0d86d9c51ffe03"
+        },
+        "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.4/injustice-2-0.1.4-windows.zip",
+        "sha256": "2f950146f4cceb3c25b23c03751b6ef7d377aa1468f5ab12117140fa2719a7be",
+        "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.4",
+        "notes": "Left stick click or F4 says your currency. Many pages say what buttons do, such as equipping gear from a Mother Box. A sound when you can use an arena object. Fighters\u0027 figures, gear of both fighters in the pause menu, what a loadout holds and what abilities do. Practice options say how to keep your changes. Partly tried in the game. Combo lessons, story and the online lobby have not been tried. The game closed by itself once during a fight, with an earlier version; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Windows testing has only just begun.",
         "compatibility": null,
         "patreon": null
       }
