@@ -1,7 +1,7 @@
 {
   "pluginId": "lethal-lawnmower",
   "repoVersion": "1",
-  "generatedAt": "2026-12-14T15:32:23.6985027Z",
+  "generatedAt": "2026-12-14T16:07:13.7557264Z",
   "games": [
     {
       "gameId": "bejeweled-3",
@@ -287,6 +287,24 @@
         "sha256": "4043985822514728f8be399ce4129dfb049443464a92c89c04727b37018439d4",
         "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.5",
         "notes": "Epic gear is no longer called legendary, and real legendary gear says so in the lists. Not heard in the game yet. Combo lessons, story and the online lobby have not been tried. The game closed by itself once during a fight, with an earlier version; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Windows testing has only just begun.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "injustice-2",
+        "pluginId": "lethal-lawnmower",
+        "version": "0.1.6",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.6/injustice-2-0.1.6-linux.zip",
+          "sha256": "06f4582eb3469ffa9e0c800076442484012a65b7e9efdfb699f1a8cc546a66f4"
+        },
+        "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.6/injustice-2-0.1.6-windows.zip",
+        "sha256": "c8d30d6907973dc19201572cbfa1ab765471975865c9c11ff30c93ecc92f3e72",
+        "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.6",
+        "notes": "Supers say the hits and damage of the whole combo. Not heard in the game yet. Combo lessons, story and the online lobby have not been tried. The game closed by itself once during a fight, with an earlier version; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Windows testing has only just begun.",
         "compatibility": null,
         "patreon": null
       }
