@@ -1,7 +1,7 @@
 {
   "pluginId": "lethal-lawnmower",
   "repoVersion": "1",
-  "generatedAt": "2026-12-13T21:42:18.9703853Z",
+  "generatedAt": "2026-12-14T00:58:30.9747184Z",
   "games": [
     {
       "gameId": "bejeweled-3",
@@ -83,6 +83,20 @@
         "sha256": "bed0ec62e7ed6d298d08cdc2b21e8389d2f1345da199159108483ec8972dc15e",
         "changelogUrl": null,
         "notes": "N key: moves made, and on move-limit quests the limit and moves left. Modes other than Classic and Zen have preliminary support that has not been through live testing by players.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "bejeweled-3",
+        "pluginId": "lethal-lawnmower",
+        "version": "0.2.2",
+        "channel": "stable",
+        "targetPlatform": null,
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/Lethal-Lawnmower/Bejeweled3-Access/releases/download/v0.2.2/bejeweled-3-0.2.2.zip",
+        "sha256": "f48846dc2fd8abbf21d6b1ef3a49e076efb56096e30991189c17766489403a59",
+        "changelogUrl": null,
+        "notes": "Controller support, by TheBlindOni. Press Create (View on Xbox) for the button list. Controller support has not been tested on Windows: this version was built on Linux and has only been run there, with a PS5 DualSense on a USB cable. If it gives you trouble on Windows, go back to 0.2.1.",
         "compatibility": null,
         "patreon": null
       }
