@@ -1,7 +1,7 @@
 {
   "pluginId": "lethal-lawnmower",
   "repoVersion": "1",
-  "generatedAt": "2026-12-14T19:41:19.1559307Z",
+  "generatedAt": "2026-12-14T19:59:32.0718752Z",
   "games": [
     {
       "gameId": "bejeweled-3",
@@ -341,6 +341,24 @@
         "sha256": "7cc11c20841775989a780017edcd3456ded179e0458c1a99ee6837cdcb5705e0",
         "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.8",
         "notes": "Tutorial texts are no longer cut off. In tutorials the right stick goes through the text, and clicking it reads all of it. Says when the game starts if another Injustice 2 mod might be installed. These mods conflict: please remove the other one first. Help with that is on the release page. Combo lessons, story and the online lobby have not been tried. The game closed by itself once during a fight, with an earlier version; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Windows testing has only just begun.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "injustice-2",
+        "pluginId": "lethal-lawnmower",
+        "version": "0.1.9",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.9/injustice-2-0.1.9-linux.zip",
+          "sha256": "feedf46db343c0601c1e3df06424b92ff1c8a89438021813ce5a77401206b4e7"
+        },
+        "packageUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.9/injustice-2-0.1.9-windows.zip",
+        "sha256": "f6d40e8603e823f0f94d36d506ebd6f7d4a86b6bed0b15f6a67074e13b7a2a6d",
+        "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.9",
+        "notes": "The guild page no longer counts down the challenge time aloud. Says when the game starts if another Injustice 2 mod might be installed. These mods conflict: please remove the other one first. Help with that is on the release page. Combo lessons, story and the online lobby have not been tried. The game closed by itself once during a fight, with an earlier version; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Windows testing has only just begun.",
         "compatibility": null,
         "patreon": null
       }
