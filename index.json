@@ -1,7 +1,7 @@
 {
   "pluginId": "lethal-lawnmower",
   "repoVersion": "1",
-  "generatedAt": "2026-12-19T12:11:53.581597Z",
+  "generatedAt": "2026-12-19T19:27:51.6417685Z",
   "games": [
     {
       "gameId": "bejeweled-3",
@@ -55,6 +55,28 @@
       "steamAppId": "627270",
       "linuxSteamAppId": null,
       "exeName": "Binaries/Retail/Injustice2.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "mortal-kombat-11",
+      "displayName": "Mortal Kombat 11",
+      "modName": "MK11 Access",
+      "description": "Screen reader support for the Steam version of Mortal Kombat 11. Reads menus, settings, pop-up messages, fighter select, towers, Kustomize, the shop, move lists, tutorials, practice and results, and announces rounds, combos, Fatal Blow, health, meters and time in fights, with optional audio cues. Guides you through the Krypt with a list of chests, levers, doors and places and a 3D sound to follow. Beta: lifts and Goro\u0027s Lair in the Krypt, events and replays are not yet tested in the game. On Linux, choose DirectX 12 when Steam asks; DirectX 11 does not start through the manager. On Windows the mod supports both. Played on Linux with Proton and Orca; on Windows, speech is verified with NVDA, but the mod is untested in the game.",
+      "steamAppId": "976310",
+      "linuxSteamAppId": null,
+      "exeName": "Binaries/Retail/MK11_DX12.exe",
       "linuxExeName": null,
       "probeRules": [],
       "linuxProbeRules": [],
@@ -395,6 +417,26 @@
         "sha256": "b2d6baf5b6e00c4d357903d5bfec129bc29090188eb3bf5b8bf581a0ab2afd9f",
         "changelogUrl": "https://github.com/Lethal-Lawnmower/injustice-access/releases/tag/injustice2-v0.1.11",
         "notes": "Practice attack levels, guild pages, Multiverse AI difficulty and headings, opponent levels; move highlights on every pause. Says when the game starts if another Injustice 2 mod might be installed. These mods conflict: please remove the other one first. Help with that is on the release page. Combo lessons, story and the online lobby have not been tried. The game closed by itself once during a fight, with an earlier version; the cause is not known. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Windows testing has only just begun.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "mortal-kombat-11": [
+      {
+        "gameId": "mortal-kombat-11",
+        "pluginId": "lethal-lawnmower",
+        "version": "0.1.0",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/Lethal-Lawnmower/mk11-access/releases/download/v0.1.0/mortal-kombat-11-0.1.0-linux.zip",
+          "sha256": "3e3a990c5028454a13d40d6a7387d50cae1fefa5f54008a3c83d49bba0c9b163"
+        },
+        "packageUrl": "https://github.com/Lethal-Lawnmower/mk11-access/releases/download/v0.1.0/mortal-kombat-11-0.1.0-windows.zip",
+        "sha256": "6eaa36f4528a3c53c9460e76fff2a8460a37e8c658faacefb7da288f23a70c18",
+        "changelogUrl": "https://github.com/Lethal-Lawnmower/mk11-access/releases/tag/v0.1.0",
+        "notes": "Beta 1. Reads menus, move lists, fights, practice and results, and guides you through the Krypt with a list and 3D sound. If you copied the mod in by hand before, remove that copy first. On Linux, choose DirectX 12 when Steam asks: DirectX 11 does not start through the manager. On Windows, speech was checked with NVDA, but nobody has played with the mod there yet. The first start makes a map of the Krypt from your game files: wait a few seconds in the main menu. How the game\u0027s servers treat a modified game is not known, so play online at your own risk. Krypt sounds provided by Amethyst.",
         "compatibility": null,
         "patreon": null
       }
